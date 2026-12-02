@@ -1,0 +1,10 @@
+{
+  "note": "Giữ 100 ảnh mô phỏng như thu2 và thử lật ngang để tăng biến thiên hướng xe.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

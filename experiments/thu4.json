@@ -1,0 +1,10 @@
+{
+  "note": "Giữ thu3 và thêm mosaic để kiểm tra ghép ảnh có giúp mô hình tổng quát hóa không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "mosaic": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
